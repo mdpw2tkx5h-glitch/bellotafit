@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0D0E12">
+  <meta name="description" content="BellotaFit: organiza tus entrenamientos, registra tu progreso y lleva un registro orientativo de comidas y suplementos. Gratis.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'">
+  <title>BellotaFit · Tu entreno, a tu ritmo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="BellotaFit">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <a class="logo" href="#inicio" aria-label="BellotaFit, inicio"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 11c0 5 2.9 8.9 6.4 9.6 3.5-.7 6.4-4.6 6.4-9.6z" fill="#C8FF3D"/><path d="M3.8 11.2C3.8 7 7.4 4.6 12 4.6s8.2 2.4 8.2 6.6z" fill="currentColor"/><path d="M12 4.8l1.6-2.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>bellotafit</a>
+      <nav id="sideNav" class="side-nav" aria-label="Secciones"></nav>
+      <p class="side-foot">Gratis, sin anuncios y sin cuenta. Tus datos se quedan en este dispositivo.</p>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <a class="logo" href="#inicio" aria-label="BellotaFit, inicio"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 11c0 5 2.9 8.9 6.4 9.6 3.5-.7 6.4-4.6 6.4-9.6z" fill="#C8FF3D"/><path d="M3.8 11.2C3.8 7 7.4 4.6 12 4.6s8.2 2.4 8.2 6.6z" fill="currentColor"/><path d="M12 4.8l1.6-2.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>bellotafit</a>
+        <div class="top-actions" id="topActions"></div>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+
+    <nav class="bottom" id="bottomNav" aria-label="Navegación principal"></nav>
+  </div>
+
+  <div id="sheet" class="sheet-wrap" hidden>
+    <div class="sheet-bg" data-act="sheet-close"></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-grip"></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>
